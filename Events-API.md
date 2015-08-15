@@ -11,8 +11,24 @@ https://go.berniesanders.com/page/event/search_results?orderby=zip_radius&zip_ra
 * `orderby` - the field you are ordering the search results by
 * `zip_radius[]` - appears to be a tuple of zip code and search radius
 * `country` - USA! USA! USA!
+* `city` - Burlington! Burlington! Burlington!
+* `state` - VT! VT! VT!
 * `radius_unit` - the unit for the search radius in `zip_radius[]` - I've only tried miles.
 * `format` - specifies the response format (I've only managed to get JSON working, XML blows up). 
+* `event_type` - specifies what kind of event it is. This is an id - examples currently surfaced in the 'advanced search' page of Bernie's site are:
+    * `` (i.e., no value) - all types
+    * `16` - Iowa Office Opening
+    * `23` - Other
+    * `20` - Petitioning
+    * `14` - Rally
+    * `22` - Registering Voters
+    * `5` - Town Meeting
+    * `24` - Volunteer activity (let's get to work!)
+    * `25` - Volunteer meeting to get organized or learn more
+    * `21` - Writing Letters to the Editor
+* `date_start` - Unix timestamp (e.g. `1433908800`) to filter events starting after - appears to be midnight for each day in Eastern time
+* `date_end` -  - Unix timestamp (e.g. `1433908800`) to filter events starting before - appears to be midnight for each day in Eastern time
+* `limit` - how many results you want back
 
 ## Sample response:
 
