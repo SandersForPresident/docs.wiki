@@ -4,11 +4,11 @@ First off, we have a Slack organization set up for discussing the efforts to bui
 
 # Current team and skills:
 
-* ajwhite
-* bahoo
-* hectorsigala
-* [mjstallard](@mjstallard) - iOS, Rails, Javascript, software development practices
-* schneidmaster
+* [ajwhite](/ajwhite)
+* [bahoo](/bahoo)
+* [hectorsigala](/hectorsigala)
+* [mjstallard](/mjstallard) - iOS, Rails, Javascript, software development practices
+* [schneidmaster])(/schneidmaster)
 
 # Skills needed:
 
