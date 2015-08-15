@@ -8,7 +8,7 @@ First off, we have a Slack organization set up for discussing the efforts to bui
 * [bahoo](/bahoo)
 * [hectorsigala](/hectorsigala)
 * [mjstallard](/mjstallard) - iOS, Rails, Javascript, software development practices
-* [schneidmaster])(/schneidmaster)
+* [schneidmaster](/schneidmaster)
 
 # Skills needed:
 
