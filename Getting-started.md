@@ -33,6 +33,6 @@ First off, we have a Slack organization set up for discussing the efforts to bui
 ## [SitesForBernie](/SandersForPresident/SitesForBernie)
 * Wordpress theme for microsites to use.
 * Tracker/Trello/Asana: ???
-* Slack channel: [#wordpress](https://codersforsanders.slack.com/messages/wordpress/)
+* Slack channel: [#sites-for-bernie](https://codersforsanders.slack.com/messages/sites-for-bernie/)
 
 
