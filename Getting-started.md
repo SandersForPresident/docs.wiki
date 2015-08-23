@@ -18,21 +18,21 @@ First off, we have a Slack organization set up for discussing the efforts to bui
 
 ## [BernieAppIOS](/SandersForPresident/BernieAppIOS)
 * Mobile app with a public info/feeds on Sanders, along with a private volunteer-focused element to it
-* Tracker/Trello/Asana: ???
+* Trello: https://trello.com/b/Qv4HNLHf/ios-application
 * Slack channel: [#bernie-app](https://codersforsanders.slack.com/messages/bernie-app/)
 
 ## [BernieAppAndroid](/SandersForPresident/BernieAppAndroid)
 * Base mobile app for info/feeds on Sanders, links to other projects, etc
-* Tracker/Trello/Asana: ???
+* Trello: https://trello.com/b/rJa4Cwj3/android-application
 * Slack channel: [#bernie-app](https://codersforsanders.slack.com/messages/bernie-app/)
 
 ## [BernieStrap](/SandersForPresident/bootstrap)
-* Tracker/Trello/Asana: ???
+* Trello: https://trello.com/b/bnTJ6HYB/berniestrap
 * Slack channel: none so far.
 
 ## [SitesForBernie](/SandersForPresident/SitesForBernie)
 * Wordpress theme for microsites to use.
-* Tracker/Trello/Asana: ???
+* Trello: https://trello.com/b/Zz68R38Q/sites-for-bernie
 * Slack channel: [#sites-for-bernie](https://codersforsanders.slack.com/messages/sites-for-bernie/)
 
 
