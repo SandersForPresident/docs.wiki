@@ -18,12 +18,12 @@ First off, we have a Slack organization set up for discussing the efforts to bui
 
 ## [BernieAppIOS](/SandersForPresident/BernieAppIOS)
 * Mobile app with a public info/feeds on Sanders, along with a private volunteer-focused element to it
-* Trello: https://trello.com/b/Qv4HNLHf/ios-application
+* Tracker: https://www.pivotaltracker.com/n/projects/1414740
 * Slack channel: [#bernie-app](https://codersforsanders.slack.com/messages/bernie-app/)
 
 ## [BernieAppAndroid](/SandersForPresident/BernieAppAndroid)
 * Base mobile app for info/feeds on Sanders, links to other projects, etc
-* Trello: https://trello.com/b/rJa4Cwj3/android-application
+* Tracker: https://www.pivotaltracker.com/n/projects/1414762
 * Slack channel: [#bernie-app](https://codersforsanders.slack.com/messages/bernie-app/)
 
 ## [BernieStrap](/SandersForPresident/bootstrap)
